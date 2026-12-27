@@ -2,17 +2,17 @@
 
 <!-- ================= ENCABEZADO PRINCIPAL ================= -->
 
+
+# 👋 ¡Hola! Bienvenid@ a mi perfil de GitHub `(・∀・)`
 <a href="https://alba070503.xyz">
   <img src="https://aniyuki.com/wp-content/uploads/2022/08/aniyuki-hello-28.gif" width="180" alt="Saludo anime" />
 </a>
 &nbsp;&nbsp;&nbsp;
+
+### Soy **Alba070503**
 <a href="https://github.com/Alba070503">
   <img src="https://github.com/Alba070503.png" width="160" alt="Avatar de Alba070503" />
 </a>
-
-# 👋 ¡Hola! Bienvenid@ a mi perfil de GitHub `(・∀・)`
-
-### Soy **Alba070503**
 
 <a href="https://alba070503.xyz">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Estudiante+de+la+FICCT+-+UAGRM+%F0%9F%8C%9F;Desarrollo+Web+Full-Stack+%26+Automatizaci%C3%B3n;Creador+de+Bots+para+WhatsApp+y+Discord+%F0%9F%A4%96;Construyendo+herramientas+para+estudiantes+%F0%9F%93%9A;Videojuegos%2C+Programaci%C3%B3n+y+Anime+%E2%9A%A1" alt="Presentación animada de Alba070503" />
